@@ -11,7 +11,7 @@
 > this is a testing repository ya bozos
 
 > [!WARNING]
-> this is a testing repository ya bozos
+> this is a testing repository ya bozos, go here https://github.com/zapSNH/zapsCoolPhotonTheme
 <h1 align="center">
 	<img src="https://github.com/user-attachments/assets/bb23b9b4-0011-4ac8-acfe-3996006bb2de" alt="oversized logowordmark" title="oversized logowordmark">
 </h1>
